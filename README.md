@@ -1,3 +1,5 @@
+<!-- markdownlint-disable MD033 MD041 -->
+<!-- MD033 and MD041 are off: the masthead and title are centered with HTML, which Markdown can't do, so the file starts with a <div>, not a heading. -->
 <div align="center">
 
 <!-- masthead: painted by Gildframe -->
@@ -23,21 +25,25 @@ It reads and writes plain Markdown, the same way Obsidian does. Point it at an e
 
 ## What's on the shelves
 
-**Notes that link**
+### Notes that link
+
 - `[[wikilinks]]`, aliases, tags and YAML frontmatter, compatible with Obsidian
 - Backlinks, and mentions of a note that aren't linked yet
 - Fast full-text search
 
-**The graph**
+### The graph
+
 - In the terminal: a **local graph** showing the note you're on and its neighbours one or two threads out
 - For the whole library: `wyrdleaf graph` renders a self-contained HTML map in the Estate palette
 
-**Diagrams**
+### Diagrams
+
 - **Mermaid** blocks inside notes, rendered natively. No browser and no Node.js. Previews appear inline in terminals that can show images (such as kitty), with a text rendering elsewhere.
 - **Excalidraw** for hand-drawn sketches: `wyrdleaf draw <name>` opens the editor in your browser and saves straight back into the library. Existing `.excalidraw.md` drawings from Obsidian are read and written as they are.
 - Text and `[[links]]` inside drawings are indexed, so a sketch shows up in a note's backlinks.
 
-**Reminders**
+### Reminders
+
 - Tasks and reminders over CalDAV, with push notifications through ntfy.
 
 ## For agents
@@ -68,6 +74,11 @@ Not yet published. When it is: macOS (Apple silicon) and static Linux (x86-64, a
 ## Kin
 
 Wyrdleaf owes a lot to the libraries before it: [Obsidian](https://obsidian.md), whose file conventions it follows, and terminal and agent-memory tools such as [zk](https://github.com/zk-org/zk) and [Basic Memory](https://github.com/basicmachines-co/basic-memory). Wyrdleaf's own corner is a library that stays Obsidian-compatible, is safe to open to agents, and keeps its private shelves private.
+
+## Contributing
+
+Start with [CONTRIBUTING.md](CONTRIBUTING.md).
+[AGENTS.md](AGENTS.md) has the full rules and the checks, and the decision records in [docs/decisions/](docs/decisions/) say why Wyrdleaf works the way it does.
 
 ## Part of the estate
 

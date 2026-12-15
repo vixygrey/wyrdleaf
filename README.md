@@ -86,4 +86,4 @@ Wyrdleaf keeps the library. Elsewhere on the estate: [Hedgewitch](https://github
 
 ## Licence
 
-TBD.
+Wyrdleaf is released under the [MIT licence](LICENSE).

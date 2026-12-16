@@ -57,14 +57,14 @@ Agents get the library as a **graph**, not a heap of files: search, read a note,
 The library's rules for guests:
 
 - **Private shelves stay locked.** Folders and tags marked `private` are never shown to agents. Not in search, not in the graph, not by direct path.
-- **Agents write to the inbox.** New notes from an agent land in `inbox/`, or in their own jj change, until you merge them.
+- **Agents write to the inbox.** New notes from an agent land in `inbox/`, or on a git branch of their own, until you merge them.
 - **Every agent page is signed.** Agent-written notes carry their author and source in frontmatter.
 - **Nothing leaves your machine.** Optional semantic search uses a local model; no note is sent anywhere unless you send it.
 
 ## How it keeps the books
 
 - **Files are the truth.** Your notes are plain Markdown in a folder. Wyrdleaf keeps a SQLite index beside them that it can rebuild at any time, so losing the index loses nothing.
-- **Sync is version control.** Git or Jujutsu, to any remote you choose.
+- **Sync is version control.** Git, to any remote you choose.
 - **Simple on purpose.** No plugin system, no canvases, no query language. If you need those, Obsidian is excellent.
 
 ## Planting

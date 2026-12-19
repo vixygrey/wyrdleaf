@@ -1,10 +1,20 @@
 # Decision records
 
-Each record captures one design decision: its context, the decision, and its consequences.
-Documents cite records by their id, for example "ADR-0001".
-An accepted record changes only through a new one that supersedes it.
-To add one, copy [0000-template.md](0000-template.md) to the next number and add a row below.
+Each file records Wyrdleaf's current decision on one topic, in the format Muniment's [decision-records](https://github.com/vixygrey/muniment/blob/main/docs/decisions/decision-records.md) sets out.
+The rules every repository on the estate follows are estate-wide and live in [Muniment's decision records](https://github.com/vixygrey/muniment/tree/main/docs/decisions); Wyrdleaf keeps no copy.
+Write a record only for a decision above the threshold that record sets: copy [_template.md](_template.md) to `<topic>.md`, then run `hedgewitch tend --index` to write its row in the table below, which Hedgewitch generates.
 
-| ADR | Decision | Status |
-| :--- | :--- | :--- |
-| [0001](0001-record-decisions.md) | Wyrdleaf records its design decisions as numbered ADRs | Accepted |
+<!-- tend:topics -->
+
+No decision records yet.
+
+<!-- /tend:topics -->
+
+## Former numbers
+
+Wyrdleaf's numbered records, and where each now lives.
+Each link in the first column is the record's last text.
+
+| Former record | Now |
+| :--- | :--- |
+| [ADR-0001](https://github.com/vixygrey/wyrdleaf/blob/8d531a3966111adb4bfba33c8279c541926c7d3c/docs/decisions/0001-record-decisions.md) | Muniment's [decision-records](https://github.com/vixygrey/muniment/blob/main/docs/decisions/decision-records.md), estate-wide |

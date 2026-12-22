@@ -21,7 +21,7 @@ Wyrdleaf is a terminal-first notes library with linked notes, a graph of how the
 
 It reads and writes plain Markdown, the same way Obsidian does. Point it at an existing vault and it simply works, and the vault still opens in Obsidian or any other Markdown app.
 
-> **Status: seedling.** Nothing here runs yet. This README is the catalogue; the issues are the shelves.
+> **Status: pre-implementation.** A seedling: nothing here runs yet. This README is the catalogue; the issues are the shelves.
 
 ## What's on the shelves
 

@@ -13,7 +13,7 @@ All of them share one palette, one type system, and one voice, set in the estate
 | **Glyph** | 📖 |
 | **Hook** | Every page a root. Every link a thread. The agents read only what you leave open. |
 
-**Motif.** An open book whose pages root into the ground, with a Crimson thread linking two pages.
+**Motif.** An open book whose pages root into the ground, with a Leaf thread linking two pages.
 
 **Why.** *To be decided: why this room and motif fit what Wyrdleaf does.*
 

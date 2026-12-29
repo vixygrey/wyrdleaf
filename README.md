@@ -2,8 +2,7 @@
 <!-- MD033 and MD041 are off: the masthead and title are centered with HTML, which Markdown can't do, so the file starts with a <div>, not a heading. -->
 <div align="center">
 
-<!-- masthead: painted by Gildframe -->
-<!-- <img src=".assets/masthead.svg" alt="Wyrdleaf — the library" width="100%" /> -->
+<img src=".assets/wyrdleaf-masthead.png" alt="Wyrdleaf, the library: a masthead Gildframe drew, with an open book in dark ink edged in pale line-work, its pages ruled with faint lines and rooting down into the ground, a green thread arcing from one page to the other, in a deep sage-green night sky, petals drifting, and the tagline: Every page a root. Every link a thread." width="100%" />
 
 # 📖 Wyrdleaf
 

@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-labelledby="title">
+<!-- Drawn by gildframe frame with the `wyrdleaf` motif, the `estate` palette and seed 7290725881086229023. -->
+<title id="title">Wyrdleaf, the library</title>
+<defs>
+<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1F2423"/><stop offset="1" stop-color="#41504A"/></linearGradient>
+<radialGradient id="moon" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#F8F8F2"/><stop offset=".7" stop-color="#F8F8F2"/><stop offset="1" stop-color="#F8F8F2" stop-opacity="0"/></radialGradient>
+<path id="petal" d="M0 -10 C7 -10 10 -3 0 10 C-10 -3 -7 -10 0 -10 Z" fill="#FFC2EC"/>
+<filter id="glow" x="-1" y="-1" width="3" height="3"><feGaussianBlur stdDeviation="4"/></filter>
+<filter id="mist" x="0" y="0" width="1" height="1"><feTurbulence type="fractalNoise" baseFrequency="0.004 0.03" numOctaves="3" seed="2127"/><feColorMatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1.6 -0.75" result="wisps"/><feFlood flood-color="#D5ECDC"/><feComposite in2="wisps" operator="in"/></filter>
+<filter id="grain" x="0" y="0" width="1" height="1"><feTurbulence type="fractalNoise" baseFrequency=".85" numOctaves="2" seed="8481"/><feColorMatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -2.2 1.25" result="specks"/><feFlood flood-color="#F8F8F2"/><feComposite in2="specks" operator="in"/></filter>
+<linearGradient id="mist-down" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F8F8F2" stop-opacity="0"/><stop offset="1" stop-color="#F8F8F2"/></linearGradient>
+<linearGradient id="mist-across" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#F8F8F2" stop-opacity="0"/><stop offset=".3" stop-color="#F8F8F2"/></linearGradient>
+<mask id="mist-fade"><rect x="427.2" y="178" width="772.8" height="90" fill="url(#mist-down)"/></mask>
+<mask id="mist-edge"><rect x="427.2" y="178" width="772.8" height="90" fill="url(#mist-across)"/></mask>
+</defs>
+<rect width="1200" height="300" fill="url(#sky)"/>
+<path d="M0 268 L0 219.4 L24 220.3 L48 220.3 L72 229.4 L96 221.5 L120 217.6 L144 204.4 L168 196.1 L192 190 L216 188.7 L240 200.4 L264 198.3 L288 205.6 L312 200.5 L336 202.9 L360 206.1 L384 211.1 L408 211 L432 219.8 L456 222.4 L480 225.1 L504 226 L528 218.2 L552 208.5 L576 202.8 L600 206.6 L624 206 L648 206.8 L672 202.5 L696 199.8 L720 192.3 L744 198.2 L768 196.3 L792 198.4 L816 206.9 L840 211.1 L864 218.3 L888 227.4 L912 226.8 L936 223.7 L960 217.5 L984 210 L1008 212.5 L1032 212.1 L1056 209.6 L1080 205 L1104 197.3 L1128 194.9 L1152 187.7 L1176 191.8 L1200 193.2 L1200 268 Z" fill="#161A19" opacity=".28"/>
+<path d="M0 268 L0 241.5 L16 237.5 L32 233.7 L48 232.3 L64 230.1 L80 236.3 L96 237.7 L112 242.3 L128 247 L144 247.5 L160 250.3 L176 246.4 L192 251.1 L208 246.4 L224 249.9 L240 247 L256 251.9 L272 247.4 L288 246.3 L304 241.7 L320 238.4 L336 236.6 L352 232.6 L368 230.8 L384 231.1 L400 236.6 L416 238.3 L432 243.1 L448 241.2 L464 246.2 L480 240.7 L496 242.5 L512 248.2 L528 249.2 L544 252.3 L560 255.4 L576 252.8 L592 251.4 L608 252.6 L624 247 L640 238.9 L656 239.7 L672 238.2 L688 237.3 L704 234.8 L720 242.2 L736 241.9 L752 237.8 L768 236.9 L784 238.6 L800 236.5 L816 240.4 L832 245 L848 249.9 L864 252.4 L880 253.3 L896 256.2 L912 253.8 L928 247.1 L944 248.6 L960 243 L976 244.3 L992 239.9 L1008 243.7 L1024 243.5 L1040 237.5 L1056 241 L1072 236.8 L1088 233.7 L1104 233.1 L1120 238.9 L1136 241.4 L1152 245.7 L1168 250.5 L1184 247.8 L1200 252.7 L1200 268 Z" fill="#161A19" opacity=".55"/>
+<rect y="268" width="1200" height="32" fill="#161A19"/>
+<g id="motif-wyrdleaf" transform="translate(1000 268) scale(1)">
+<g fill="none" stroke="#F8F8F2" stroke-width="1.8" stroke-linecap="round">
+<path d="M0 -40 C-4 -26 4 -16 -2 0 C-6 10 -2 18 -8 26"/>
+<path d="M-2 0 C-12 6 -20 6 -28 14"/>
+<path d="M-44 -44 C-40 -30 -52 -20 -50 -8 C-48 2 -58 10 -66 20"/>
+<path d="M-50 -8 C-60 -10 -68 -6 -74 0"/>
+<path d="M-84 -38 C-90 -26 -86 -14 -96 -4 C-100 2 -104 8 -104 16"/>
+<path d="M44 -42 C38 -30 50 -18 46 -6 C42 4 52 12 60 22"/>
+<path d="M46 -6 C56 -8 64 -4 70 4"/>
+<path d="M84 -36 C92 -24 86 -10 96 0 C100 6 98 14 102 20"/>
+<path d="M20 -42 C22 -28 14 -20 16 -8"/>
+</g>
+<g fill="#161A19" stroke="#F8F8F2" stroke-width="2" stroke-linejoin="round">
+<path d="M0 -40 C-30 -52 -66 -50 -96 -36 V-128 C-66 -142 -30 -142 0 -128 Z"/>
+<path d="M0 -40 C30 -52 66 -50 96 -36 V-128 C66 -142 30 -142 0 -128 Z"/>
+</g>
+<path d="M-84 -114 C-62 -124 -32 -124 -12 -116 M12 -116 C32 -124 62 -124 84 -114 M-84 -102 C-62 -112 -32 -112 -12 -104 M12 -104 C32 -112 62 -112 84 -102 M-84 -90 C-62 -100 -32 -100 -12 -92 M12 -92 C32 -100 62 -100 84 -90 M-84 -78 C-62 -88 -32 -88 -12 -80 M12 -80 C32 -88 62 -88 84 -78 M-84 -66 C-62 -76 -32 -76 -12 -68 M12 -68 C32 -76 62 -76 84 -66 M-84 -54 C-62 -64 -32 -64 -12 -56 M12 -56 C32 -64 62 -64 84 -54" fill="none" stroke="#F8F8F2" stroke-width=".9" opacity=".55"/>
+<path d="M-46 -94 C-30 -150 30 -156 50 -82" fill="none" stroke="#A8E88F" stroke-width="1.8" stroke-linecap="round"/>
+<g fill="#A8E88F"><circle cx="-46" cy="-94" r="2.6"/><circle cx="50" cy="-82" r="2.6"/></g>
+</g>
+<g mask="url(#mist-edge)"><rect x="427.2" y="178" width="772.8" height="90" filter="url(#mist)" mask="url(#mist-fade)" opacity=".35"/></g>
+<use href="#petal" transform="translate(775.7 190.5) rotate(43.3) scale(1.2)" opacity="0.9"/>
+<use href="#petal" transform="translate(856.2 225.8) rotate(278.1) scale(1.3)" opacity="0.8"/>
+<use href="#petal" transform="translate(812.6 77.7) rotate(153.7) scale(1.7)" opacity="0.8"/>
+<use href="#petal" transform="translate(649.2 108.5) rotate(49.1) scale(1.5)" opacity="0.9"/>
+<use href="#petal" transform="translate(596.9 163.1) rotate(279.1) scale(1.3)" opacity="0.8"/>
+<use href="#petal" transform="translate(816 144.1) rotate(287.5) scale(1.5)"/>
+<rect width="1200" height="300" filter="url(#grain)" opacity=".08"/>
+<text x="70" y="135" font-family="Liberation Serif, serif" font-size="76" letter-spacing="2" fill="#F8F8F2">Wyrdleaf</text>
+<text x="74" y="178" font-family="Liberation Serif, serif" font-size="24" font-style="italic" letter-spacing="3" fill="#FFC2EC">the library</text>
+<line x1="74" y1="198" x2="397.2" y2="198" stroke="#A8E88F" stroke-width="2"/>
+<text x="74" y="232" font-family="Liberation Sans, sans-serif" font-size="19" fill="#D5ECDC">Every page a root. Every link a thread.</text>
+</svg>
